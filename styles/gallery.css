@@ -79,6 +79,30 @@
     margin: 0;
 }
 
+.gallery-card figcaption {
+    padding: 25px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-card h2 {
+    color: #513522;
+    font-size: 19px;
+    margin: 0 0 10px;
+    text-align: center;
+}
+
+.gallery-card p {
+    color: #786657;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    text-align: center;
+}
+
 /* Footer */
 
 .site-footer {
