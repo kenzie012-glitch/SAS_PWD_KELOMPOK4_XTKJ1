@@ -356,3 +356,44 @@
         text-align: center;
     }
 }
+
+.site-footer {
+    background-color: #513522;
+    color: #fffaf3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 5%;
+    gap: 20px;
+}
+
+.footer-info h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+    color: #ffffff;
+}
+
+.footer-info p {
+    font-size: 14px;
+    margin: 0;
+    color: #e5d5c5;
+}
+
+.footer-copyright {
+    font-size: 14px;
+    margin: 0;
+    text-align: right;
+    color: #e5d5c5;
+}
+
+@media (max-width: 600px) {
+    .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .footer-copyright {
+        text-align: left;
+    }
+}
