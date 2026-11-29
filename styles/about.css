@@ -1,0 +1,358 @@
+/*nigg*/ 
+
+.about-page {
+    background-color: #fffaf3;
+    color: #513522;
+}
+
+.about-intro {
+    padding: 90px 7% 80px;
+    text-align: center;
+}
+
+.about-intro-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-label {
+    display: inline-block;
+    color: #a66b3f;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.about-intro h1 {
+    color: #513522;
+    font-size: 44px;
+    margin-bottom: 22px;
+}
+
+.about-intro p {
+    color: #786657;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-products {
+    padding: 80px 7%;
+    background-color: #f3e8dc;
+}
+
+.about-products-content {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-products-text h2 {
+    color: #513522;
+    font-size: 34px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+.about-products-text p {
+    color: #786657;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.about-product-highlight {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.highlight-item {
+    padding: 28px;
+    background-color: #fffaf3;
+    border-left: 4px solid #a66b3f;
+}
+
+.highlight-number {
+    display: block;
+    color: #a66b3f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.highlight-item h3 {
+    color: #513522;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.highlight-item p {
+    color: #786657;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.about-values {
+    padding: 90px 7%;
+}
+
+.about-values-heading {
+    max-width: 750px;
+    text-align: center;
+    margin: 0 auto 45px;
+}
+
+.about-values-heading h2 {
+    color: #513522;
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.about-values-heading p {
+    color: #786657;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.about-values-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.about-value-card {
+    padding: 40px;
+    border-radius: 14px;
+    transition: transform 0.3s ease;
+}
+
+.about-value-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-mission {
+    background-color: #513522;
+    color: #fffaf3;
+}
+
+.about-vision {
+    background-color: #ead8c4;
+    color: #513522;
+}
+
+.about-value-number {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    opacity: 0.7;
+}
+
+.about-value-card h3 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.about-value-card p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.about-mission p {
+    color: #fffaf3;
+}
+
+.about-vision p {
+    color: #786657;
+}
+
+/* Feedback */
+
+.about-feedback {
+    padding: 80px 7%;
+    background-color: #f3e8dc;
+}
+
+.about-feedback-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-feedback h2 {
+    color: #513522;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about-feedback p {
+    color: #786657;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.about-contact-link {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #513522;
+    color: #fffaf3;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.about-contact-link:hover {
+    background-color: #a66b3f;
+}
+
+.about-closing {
+    padding: 85px 7%;
+    background-color: #513522;
+    color: #fffaf3;
+    text-align: center;
+}
+
+.about-closing-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about-closing .about-label {
+    color: #d7a77d;
+}
+
+.about-closing h2 {
+    font-size: 35px;
+    margin-bottom: 22px;
+}
+
+.about-closing p {
+    color: #f0dfce;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.about-closing-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.about-button {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #a66b3f;
+    color: #fffaf3;
+    text-decoration: none;
+    border: 1px solid #a66b3f;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.about-button:hover {
+    background-color: #c28a60;
+    border-color: #c28a60;
+}
+
+.about-button-outline {
+    background-color: transparent;
+    border-color: #fffaf3;
+}
+
+.about-button-outline:hover {
+    background-color: #fffaf3;
+    color: #513522;
+    border-color: #fffaf3;
+}
+
+@media (max-width: 900px) {
+    .about-products-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-values-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-intro {
+        padding: 55px 5%;
+    }
+
+    .about-intro h1 {
+        font-size: 34px;
+    }
+
+    .about-intro p {
+        font-size: 14px;
+    }
+
+    .about-products {
+        padding: 55px 5%;
+    }
+
+    .about-products-text h2 {
+        font-size: 28px;
+    }
+
+    .about-values {
+        padding: 55px 5%;
+    }
+
+    .about-values-heading h2 {
+        font-size: 28px;
+    }
+
+    .about-value-card {
+        padding: 30px;
+    }
+
+    .about-value-card h3 {
+        font-size: 24px;
+    }
+
+    .about-feedback {
+        padding: 55px 5%;
+    }
+
+    .about-feedback h2 {
+        font-size: 28px;
+    }
+
+    .about-closing {
+        padding: 55px 5%;
+    }
+
+    .about-closing h2 {
+        font-size: 28px;
+    }
+
+    .about-closing-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-button {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+}
